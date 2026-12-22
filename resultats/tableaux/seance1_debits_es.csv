@@ -1,0 +1,4 @@
+Modulation,M,m,Rb_kbps,Es,Reciprocite,HammingVoisins
+BPSK,2,1,100,1,1,1
+QPSK,4,2,200,1,1,1
+16QAM,16,4,400,1,1,1
